@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "cobblebadges",
+	"version": "${version}",
+	"name": "Cobble Badges",
+	"description": "Adds badges from generations 1-6 games",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/cobblebadges/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.dha.cobblebadges.CobbleBadges"
+		],
+		"fabric-datagen": [
+			"net.dha.cobblebadges.CobbleBadgesDataGenerator"
+		],
+        "client": [
+          "net.dha.cobblebadges.CobbleBadgesClient"
+        ]
+	},
+	"mixins": [
+		"cobblebadges.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
